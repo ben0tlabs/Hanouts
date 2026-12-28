@@ -107,31 +107,3 @@ Sigue las reglas de `CLAUDE.md`:
 ## Licencia
 
 Proprietario - Hanout Systems
-
----
-
-## Memoria y Orquestación de Agentes
-
-### Memoria Persistente MCP
-- **Ubicación**: `.claude/memory.json` (configurado en `.mcp.json`)
-- **Uso**: Para persistir decisiones, entidades y estado de aprendizaje
-
-### Claude Squad - Orquestación Multi-Agente
-```bash
-# Instalar Claude Squad
-npm install -g @smtg-ai/claude-squad
-
-# Trabajar en paralelo sobre microservicios
-cs start auth-service --agent @backend-lead
-cs start pos-gateway --agent @backend-lead
-```
-
-### LangGraph Orquestador
-```bash
-# Ejecutar tarea crítica con aprendizaje continuo
-cd tools/langgraph-orchestrator
-python orchestrator.py
-
-# Ver archivo de ejemplo
-.env.example -> ANTHROPIC_API_KEY=
-```
